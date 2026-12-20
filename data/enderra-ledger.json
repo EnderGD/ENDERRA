@@ -1,0 +1,135 @@
+{
+  "accounts": {
+    "end_4baab4d380059707e481a05f": {
+      "sessionId": "end_4baab4d380059707e481a05f",
+      "plan": "free",
+      "freeDailyCredits": 40,
+      "freeDailyAllowance": 40,
+      "premiumDailyCredits": 0,
+      "premiumDailyAllowance": 0,
+      "bonusCredits": 25,
+      "lastDailyResetAt": "2026-12-20T09:50:24.250Z",
+      "ledger": [
+        {
+          "id": "tx_b73954e814d4",
+          "timestamp": "2026-12-20T09:50:24.251Z",
+          "type": "daily_claim",
+          "amount": 40,
+          "bucket": "free_daily",
+          "description": "Initial daily free studio allowance",
+          "mode": "live"
+        },
+        {
+          "id": "tx_e5e6bb84568d",
+          "timestamp": "2026-12-20T09:50:24.251Z",
+          "type": "bonus_grant",
+          "amount": 25,
+          "bucket": "bonus",
+          "description": "Founder prototype starter bonus credits",
+          "mode": "live"
+        }
+      ]
+    },
+    "end_8b6e1ad1004789327ac75e6a": {
+      "sessionId": "end_8b6e1ad1004789327ac75e6a",
+      "plan": "free",
+      "freeDailyCredits": 38,
+      "freeDailyAllowance": 40,
+      "premiumDailyCredits": 0,
+      "premiumDailyAllowance": 0,
+      "bonusCredits": 25,
+      "lastDailyResetAt": "2026-12-20T09:50:40.240Z",
+      "ledger": [
+        {
+          "id": "tx_0be6cceaed46",
+          "timestamp": "2026-12-20T09:50:44.185Z",
+          "type": "deduction",
+          "amount": -2,
+          "bucket": "free_daily",
+          "modelId": "enderra-multipass-text",
+          "workspace": "verify",
+          "description": "5-Pass AI Verification (text)",
+          "mode": "live"
+        },
+        {
+          "id": "tx_9c4edbe6dc33",
+          "timestamp": "2026-12-20T09:50:40.241Z",
+          "type": "daily_claim",
+          "amount": 40,
+          "bucket": "free_daily",
+          "description": "Initial daily free studio allowance",
+          "mode": "live"
+        },
+        {
+          "id": "tx_25ee07a0beba",
+          "timestamp": "2026-12-20T09:50:40.241Z",
+          "type": "bonus_grant",
+          "amount": 25,
+          "bucket": "bonus",
+          "description": "Founder prototype starter bonus credits",
+          "mode": "live"
+        }
+      ]
+    },
+    "end_db9ae3e0555487583cc2cdef": {
+      "sessionId": "end_db9ae3e0555487583cc2cdef",
+      "plan": "free",
+      "freeDailyCredits": 40,
+      "freeDailyAllowance": 40,
+      "premiumDailyCredits": 0,
+      "premiumDailyAllowance": 0,
+      "bonusCredits": 25,
+      "lastDailyResetAt": "2026-12-20T09:51:11.668Z",
+      "ledger": [
+        {
+          "id": "tx_37844aba3a0e",
+          "timestamp": "2026-12-20T09:51:11.668Z",
+          "type": "daily_claim",
+          "amount": 40,
+          "bucket": "free_daily",
+          "description": "Initial daily free studio allowance",
+          "mode": "live"
+        },
+        {
+          "id": "tx_94a9cc66f015",
+          "timestamp": "2026-12-20T09:51:11.668Z",
+          "type": "bonus_grant",
+          "amount": 25,
+          "bucket": "bonus",
+          "description": "Founder prototype starter bonus credits",
+          "mode": "live"
+        }
+      ]
+    },
+    "end_1f35ab24fbee08fbdd6b9a97": {
+      "sessionId": "end_1f35ab24fbee08fbdd6b9a97",
+      "plan": "free",
+      "freeDailyCredits": 40,
+      "freeDailyAllowance": 40,
+      "premiumDailyCredits": 0,
+      "premiumDailyAllowance": 0,
+      "bonusCredits": 25,
+      "lastDailyResetAt": "2026-12-20T09:51:56.376Z",
+      "ledger": [
+        {
+          "id": "tx_a73e29a2904c",
+          "timestamp": "2026-12-20T09:51:56.376Z",
+          "type": "daily_claim",
+          "amount": 40,
+          "bucket": "free_daily",
+          "description": "Initial daily free studio allowance",
+          "mode": "live"
+        },
+        {
+          "id": "tx_87b88c911d20",
+          "timestamp": "2026-12-20T09:51:56.376Z",
+          "type": "bonus_grant",
+          "amount": 25,
+          "bucket": "bonus",
+          "description": "Founder prototype starter bonus credits",
+          "mode": "live"
+        }
+      ]
+    }
+  }
+}
